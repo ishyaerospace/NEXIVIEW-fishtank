@@ -1,7 +1,7 @@
 import Navbar from "@/components/Navbar";
 
-export default function Home(){
+export default function Fishtank(){
     return (
-        <Navbar/>
+        <Navbar selected_node="nodes"/>
     );
 }
